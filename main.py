@@ -7,3 +7,8 @@ def avg_mark(mark):
     return sum(mark) / len(mark)
 
 print(avg_mark(student1["mark"]))  
+
+def Total(mark):
+    return sum(mark)
+
+print(avg_mark(student1["mark"]))  
